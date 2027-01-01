@@ -78,6 +78,7 @@ Web app (PWA) para la protectora canina ADAM (El Masnou). Sirve para gestionar t
 - [x] **0.5** Crear los componentes UI básicos en `components/ui/`: `Button`, `Card`, `Input`, `Badge`, `Dialog`, `Spinner`, `EmptyState`, `Toast`. Con Tailwind, sin librerías externas.
 - [x] **0.6** Crear el layout de la app con navegación inferior en móvil y barra lateral en escritorio. Secciones: Turnos, Perros, Incidencias, Fotos, Novedades, Campañas y (solo admin) Administración.
 - [x] **0.7** Configurar Prettier y un script `npm run check` que ejecute tsc, lint y format.
+- [x] **0.8** Configurar sistema de testing: Vitest + React Testing Library + Playwright. 76 tests pasando (componentes UI, layout, constantes, E2E).
 
 # FASE 1 — Autenticación, roles y turnos (MVP)
 
